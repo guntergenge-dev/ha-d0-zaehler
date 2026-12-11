@@ -1,0 +1,14 @@
+{
+  "domain": "d0_zaehler",
+  "name": "D0-Stromzähler (TCP)",
+  "codeowners": [
+    "@guntergenge-dev"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/guntergenge-dev/ha-d0-zaehler",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/guntergenge-dev/ha-d0-zaehler/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

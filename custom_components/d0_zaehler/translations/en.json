@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "D0 electricity meter via TCP",
+        "description": "IP address and port of the serial-to-Ethernet converter (e.g. WIZnet, ser2net) the D0 optical head is attached to. Often only one connection at a time is allowed.",
+        "data": {"host": "Host", "port": "Port"}
+      }
+    },
+    "error": {"cannot_connect": "No connection or no complete telegram received."},
+    "abort": {"already_configured": "This meter is already configured."}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Settings",
+        "data": {"intervall": "Update interval in seconds"}
+      }
+    }
+  }
+}

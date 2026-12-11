@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "D0-Stromzähler über TCP",
+        "description": "IP-Adresse und Port des Seriell-Ethernet-Wandlers (z. B. WIZnet, ser2net), an dem der D0-Lesekopf hängt. Der Wandler erlaubt oft nur eine Verbindung gleichzeitig.",
+        "data": {"host": "Host", "port": "Port"}
+      }
+    },
+    "error": {"cannot_connect": "Keine Verbindung oder kein vollständiges Telegramm empfangen."},
+    "abort": {"already_configured": "Dieser Zähler ist bereits eingerichtet."}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Einstellungen",
+        "data": {"intervall": "Aktualisierung in Sekunden"}
+      }
+    }
+  }
+}

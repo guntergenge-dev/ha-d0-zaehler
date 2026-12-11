@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6C8794"/>
+      <stop offset="1" stop-color="#465A65"/>
+    </linearGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C8F7DC"/>
+      <stop offset="1" stop-color="#8EE3B5"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="1" stop-color="#FFB300"/>
+    </linearGradient>
+    <radialGradient id="ir" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF8A80"/>
+      <stop offset="0.45" stop-color="#FF1744"/>
+      <stop offset="1" stop-color="#B71C1C"/>
+    </radialGradient>
+    <radialGradient id="head" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#5C6B73"/>
+      <stop offset="1" stop-color="#1C252B"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Gehäuse -->
+  <rect x="20" y="12" width="216" height="232" rx="34" fill="url(#body)"/>
+  <rect x="20" y="12" width="216" height="232" rx="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3"/>
+
+  <!-- Display -->
+  <rect x="42" y="36" width="172" height="74" rx="14" fill="#1B262C"/>
+  <rect x="49" y="43" width="158" height="60" rx="9" fill="url(#lcd)"/>
+  <g fill="#1E4D3A">
+    <!-- 7-Segment-artige Ziffern als Balken -->
+    <g transform="translate(58,52)">
+      <rect x="0" y="0" width="22" height="6" rx="2"/><rect x="0" y="0" width="6" height="42" rx="2"/><rect x="16" y="0" width="6" height="42" rx="2"/><rect x="0" y="36" width="22" height="6" rx="2"/>
+    </g>
+    <g transform="translate(78,52)">
+      <rect x="16" y="0" width="6" height="42" rx="2"/>
+    </g>
+    <g transform="translate(114,52)">
+      <rect x="0" y="0" width="22" height="6" rx="2"/><rect x="16" y="0" width="6" height="21" rx="2"/><rect x="0" y="18" width="22" height="6" rx="2"/><rect x="0" y="21" width="6" height="21" rx="2"/><rect x="0" y="36" width="22" height="6" rx="2"/>
+    </g>
+  </g>
+  <text x="196" y="96" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="17" fill="#1E4D3A">kWh</text>
+
+  <!-- Blitz -->
+  <path d="M86 124 L50 186 H78 L66 232 L114 164 H86 L104 124 Z" fill="url(#bolt)" stroke="#8A5A00" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Optischer Lesekopf (D0) -->
+  <circle cx="172" cy="182" r="44" fill="#16202A"/>
+  <circle cx="172" cy="182" r="38" fill="url(#head)" stroke="#9FB3BE" stroke-opacity="0.55" stroke-width="3"/>
+  <circle cx="172" cy="182" r="12" fill="url(#ir)"/>
+  <!-- IR-Wellen -->
+  <g fill="none" stroke="#FF5252" stroke-width="4.5" stroke-linecap="round">
+    <path d="M190 164 A26 26 0 0 1 190 200" stroke-opacity="0.9"/>
+    <path d="M154 164 A26 26 0 0 0 154 200" stroke-opacity="0.9"/>
+  </g>
+</svg>
